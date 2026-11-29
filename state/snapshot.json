@@ -1062,6 +1062,15 @@
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E470187-000/00"
 },
+"E470836-000": {
+"base": 9.9,
+"currency": "$",
+"gender": "BABY",
+"id": "E470836-000",
+"name": "Baby Socks | 3 Pairs",
+"price": 9.9,
+"url": "https://www.uniqlo.com/us/en/products/E470836-000/00"
+},
 "E470960-000": {
 "base": 4.9,
 "currency": "$",
@@ -1232,15 +1241,6 @@
 "name": "Clean Belt",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E473471-000/00"
-},
-"E473533-000": {
-"base": 49.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E473533-000",
-"name": "Super Non-Iron Jersey Slim Shirt | Striped",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E473533-000/00"
 },
 "E473534-000": {
 "base": 49.9,
@@ -4519,13 +4519,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E486116-000/00"
 },
 "E486117-000": {
-"base": 19.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486117-000",
 "name": "Sweatshirt",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E486117-000/01"
+"price": 39.9,
+"url": "https://www.uniqlo.com/us/en/products/E486117-000/00"
 },
 "E486119-000": {
 "base": 29.9,
@@ -6165,6 +6165,15 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E487339-000/00"
 },
+"E487340-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "KIDS",
+"id": "E487340-000",
+"name": "PEANUTS DRY Sweatshirt",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E487340-000/00"
+},
 "E487348-000": {
 "base": 69.9,
 "currency": "$",
@@ -7254,15 +7263,6 @@
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E488247-000/00"
 },
-"E488248-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E488248-000",
-"name": "ONE PIECE UT Graphic T-Shirt",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E488248-000/00"
-},
 "E488250-000": {
 "base": 29.9,
 "currency": "$",
@@ -7712,15 +7712,6 @@
 "name": "Denim Culottes | Recycled",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488781-000/00"
-},
-"E488785-000": {
-"base": 29.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488785-000",
-"name": "Zip-Up Short Jacket | Pattern",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E488785-000/00"
 },
 "E488787-000": {
 "base": 29.9,
@@ -9242,6 +9233,15 @@
 "name": "Down Coat",
 "price": 99.9,
 "url": "https://www.uniqlo.com/us/en/products/E490438-000/00"
+},
+"E490451-000": {
+"base": 39.9,
+"currency": "$",
+"gender": "UNISEX",
+"id": "E490451-000",
+"name": "Jersey Barrel Pants | Short",
+"price": 39.9,
+"url": "https://www.uniqlo.com/us/en/products/E490451-000/00"
 },
 "E490460-000": {
 "base": 39.9,
@@ -11134,5 +11134,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E495975-000/00"
 }
 },
-"saved_at": 1795941793
+"saved_at": 1795974419
 }
