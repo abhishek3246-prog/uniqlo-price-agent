@@ -601,7 +601,7 @@
 "id": "E462244-000",
 "name": "HEATTECH Soft Pile Heather Socks",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E462244-000/01"
+"url": "https://www.uniqlo.com/us/en/products/E462244-000/00"
 },
 "E462336-000": {
 "base": 49.9,
@@ -3339,15 +3339,6 @@
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E483872-000/00"
 },
-"E483877-000": {
-"base": 29.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E483877-000",
-"name": "Denim Boxy Shirt | Half Sleeve",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E483877-000/01"
-},
 "E483888-000": {
 "base": 7.9,
 "currency": "$",
@@ -4148,15 +4139,6 @@
 "name": "DRY Pique Striped Polo Shirt | Narrow Stripe",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E485566-000/00"
-},
-"E485567-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E485567-000",
-"name": "DRY Pique Striped Polo Shirt | Multi",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E485567-000/00"
 },
 "E485593-000": {
 "base": 49.9,
@@ -6003,15 +5985,6 @@
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E487277-000/00"
 },
-"E487286-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487286-000",
-"name": "Combination Tiered Dress",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E487286-000/00"
-},
 "E487323-000": {
 "base": 229.9,
 "currency": "$",
@@ -6489,15 +6462,6 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E487832-000/00"
 },
-"E487842-000": {
-"base": 99.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E487842-000",
-"name": "Duffle Coat",
-"price": 99.9,
-"url": "https://www.uniqlo.com/us/en/products/E487842-000/00"
-},
 "E487846-000": {
 "base": 39.9,
 "currency": "$",
@@ -6813,15 +6777,6 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E488083-000/00"
 },
-"E488084-000": {
-"base": 29.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488084-000",
-"name": "Pleated Chino Pants",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E488084-000/00"
-},
 "E488089-000": {
 "base": 19.9,
 "currency": "$",
@@ -6830,6 +6785,15 @@
 "name": "Shirring Skirt",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488089-000/00"
+},
+"E488090-000": {
+"base": 4.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E488090-000",
+"name": "Socks | Paisley",
+"price": 4.9,
+"url": "https://www.uniqlo.com/us/en/products/E488090-000/00"
 },
 "E488091-000": {
 "base": 4.9,
@@ -6928,7 +6892,7 @@
 "id": "E488148-000",
 "name": "HEATTECH Socks | Cable",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E488148-000/01"
+"url": "https://www.uniqlo.com/us/en/products/E488148-000/00"
 },
 "E488149-000": {
 "base": 7.9,
@@ -7209,15 +7173,6 @@
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E488309-000/00"
 },
-"E488358-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488358-000",
-"name": "Cotton Boxer Easy Shorts | Check",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E488358-000/00"
-},
 "E488359-000": {
 "base": 9.9,
 "currency": "$",
@@ -7425,15 +7380,6 @@
 "price": 59.9,
 "url": "https://www.uniqlo.com/us/en/products/E488723-000/00"
 },
-"E488726-000": {
-"base": 59.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E488726-000",
-"name": "Denim Trucker Jacket",
-"price": 59.9,
-"url": "https://www.uniqlo.com/us/en/products/E488726-000/00"
-},
 "E488728-000": {
 "base": 29.9,
 "currency": "$",
@@ -7523,15 +7469,6 @@
 "name": "Souffle Yarn Skipper Polo Sweater | Stripe",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488761-000/00"
-},
-"E488762-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E488762-000",
-"name": "AIRism Cotton Striped T-Shirt",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E488762-000/00"
 },
 "E488774-000": {
 "base": 59.9,
@@ -8369,15 +8306,6 @@
 "name": "Stretch Cotton Shorts | 3 Pairs | Heart",
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E489344-000/00"
-},
-"E489367-000": {
-"base": 59.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E489367-000",
-"name": "Straight Jeans | Distressed",
-"price": 59.9,
-"url": "https://www.uniqlo.com/us/en/products/E489367-000/00"
 },
 "E489368-000": {
 "base": 59.9,
@@ -12061,5 +11989,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E495975-000/00"
 }
 },
-"saved_at": 1796512477
+"saved_at": 1796529445
 }
