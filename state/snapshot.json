@@ -1090,13 +1090,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E471601-000/01"
 },
 "E471808-000": {
-"base": 39.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E471808-000",
 "name": "Sweat Oversized Pullover Hoodie",
-"price": 39.9,
-"url": "https://www.uniqlo.com/us/en/products/E471808-000/01"
+"price": 49.9,
+"url": "https://www.uniqlo.com/us/en/products/E471808-000/00"
 },
 "E471809-000": {
 "base": 39.9,
@@ -1378,13 +1378,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E475053-000/01"
 },
 "E475344-000": {
-"base": 29.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E475344-000",
 "name": "Jersey Barrel Pants",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E475344-000/01"
+"price": 49.9,
+"url": "https://www.uniqlo.com/us/en/products/E475344-000/00"
 },
 "E475367-000": {
 "base": 19.9,
@@ -2150,15 +2150,6 @@
 "name": "HEATTECH Knee High Socks | Ribbed",
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E480732-000/00"
-},
-"E480736-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E480736-000",
-"name": "HEATTECH Leg Shaper Tights",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E480736-000/00"
 },
 "E480740-000": {
 "base": 49.9,
@@ -3203,15 +3194,6 @@
 "name": "Pokémon UT Graphic T-Shirt",
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E483675-000/00"
-},
-"E483677-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E483677-000",
-"name": "Pokémon UT Graphic T-Shirt",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E483677-000/00"
 },
 "E483678-000": {
 "base": 9.9,
@@ -4779,6 +4761,15 @@
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E486424-000/00"
 },
+"E486424-003": {
+"base": 9.9,
+"currency": "$",
+"gender": "BABY",
+"id": "E486424-003",
+"name": "Baby Socks | 3 Pairs",
+"price": 9.9,
+"url": "https://www.uniqlo.com/us/en/products/E486424-003/00"
+},
 "E486429-000": {
 "base": 19.9,
 "currency": "$",
@@ -5282,15 +5273,6 @@
 "name": "Fleece Hat",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E486814-000/00"
-},
-"E486817-000": {
-"base": 39.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E486817-000",
-"name": "Hooded Blouson",
-"price": 39.9,
-"url": "https://www.uniqlo.com/us/en/products/E486817-000/00"
 },
 "E486821-000": {
 "base": 69.9,
@@ -7334,15 +7316,6 @@
 "name": "Straight Jeans | Selvedge | Tall",
 "price": 59.9,
 "url": "https://www.uniqlo.com/us/en/products/E488686-000/00"
-},
-"E488691-000": {
-"base": 69.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488691-000",
-"name": "Fluffy Cashmere Vest",
-"price": 69.9,
-"url": "https://www.uniqlo.com/us/en/products/E488691-000/00"
 },
 "E488694-000": {
 "base": 19.9,
@@ -10242,15 +10215,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E491787-000/00"
 },
-"E491888-000": {
-"base": 12.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E491888-000",
-"name": "Regular Socks | 3 Pairs | One Point",
-"price": 12.9,
-"url": "https://www.uniqlo.com/us/en/products/E491888-000/00"
-},
 "E491889-000": {
 "base": 7.9,
 "currency": "$",
@@ -11971,5 +11935,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E495975-000/00"
 }
 },
-"saved_at": 1796563578
+"saved_at": 1796593891
 }
