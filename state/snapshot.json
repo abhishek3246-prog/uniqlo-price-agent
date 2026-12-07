@@ -1090,13 +1090,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E471601-000/01"
 },
 "E471808-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E471808-000",
 "name": "Sweat Oversized Pullover Hoodie",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E471808-000/00"
+"price": 39.9,
+"url": "https://www.uniqlo.com/us/en/products/E471808-000/01"
 },
 "E471809-000": {
 "base": 39.9,
@@ -2384,15 +2384,6 @@
 "name": "Baby Short Sleeve Bodysuit",
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E481838-000/00"
-},
-"E481881-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E481881-000",
-"name": "Baby Leggings | Printed",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E481881-000/00"
 },
 "E481897-000": {
 "base": 9.9,
@@ -4698,15 +4689,6 @@
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E486372-001/00"
 },
-"E486386-000": {
-"base": 5.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E486386-000",
-"name": "Baby The Picture Book Collection Long Sleeve Bodysuit | miffy",
-"price": 5.9,
-"url": "https://www.uniqlo.com/us/en/products/E486386-000/00"
-},
 "E486387-000": {
 "base": 5.9,
 "currency": "$",
@@ -4760,15 +4742,6 @@
 "name": "Baby Socks | 3 Pairs",
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E486424-000/00"
-},
-"E486424-003": {
-"base": 9.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E486424-003",
-"name": "Baby Socks | 3 Pairs",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E486424-003/00"
 },
 "E486429-000": {
 "base": 19.9,
@@ -5985,15 +5958,6 @@
 "price": 99.9,
 "url": "https://www.uniqlo.com/us/en/products/E487328-000/00"
 },
-"E487337-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E487337-000",
-"name": "PEANUTS DRY Sweatshirt",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E487337-000/00"
-},
 "E487339-000": {
 "base": 19.9,
 "currency": "$",
@@ -6155,15 +6119,6 @@
 "name": "Merino Blended Shirt Collar Cardigan",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E487488-000/00"
-},
-"E487514-000": {
-"base": 39.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487514-000",
-"name": "Wool Cashmere V-Neck Short Sweater",
-"price": 39.9,
-"url": "https://www.uniqlo.com/us/en/products/E487514-000/00"
 },
 "E487515-000": {
 "base": 39.9,
@@ -7317,6 +7272,15 @@
 "price": 59.9,
 "url": "https://www.uniqlo.com/us/en/products/E488686-000/00"
 },
+"E488691-000": {
+"base": 69.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E488691-000",
+"name": "Fluffy Cashmere Vest",
+"price": 69.9,
+"url": "https://www.uniqlo.com/us/en/products/E488691-000/00"
+},
 "E488694-000": {
 "base": 19.9,
 "currency": "$",
@@ -8028,15 +7992,6 @@
 "price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E489160-000/00"
 },
-"E489162-000": {
-"base": 29.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E489162-000",
-"name": "Souffle Yarn Triangle Scarf",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E489162-000/00"
-},
 "E489163-000": {
 "base": 7.9,
 "currency": "$",
@@ -8504,15 +8459,6 @@
 "name": "Ribbed Sleeveless Top | Striped",
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E489483-000/00"
-},
-"E489487-000": {
-"base": 39.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E489487-000",
-"name": "Pile Lined Fleece Blouson | Print",
-"price": 39.9,
-"url": "https://www.uniqlo.com/us/en/products/E489487-000/00"
 },
 "E489492-000": {
 "base": 49.9,
@@ -11935,5 +11881,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E495975-000/00"
 }
 },
-"saved_at": 1796593891
+"saved_at": 1796614059
 }
