@@ -594,6 +594,15 @@
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E462237-000/00"
 },
+"E462244-000": {
+"base": 5.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E462244-000",
+"name": "HEATTECH Soft Pile Heather Socks",
+"price": 5.9,
+"url": "https://www.uniqlo.com/us/en/products/E462244-000/01"
+},
 "E462336-000": {
 "base": 49.9,
 "currency": "$",
@@ -2007,15 +2016,6 @@
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E479620-000/00"
 },
-"E479672-000": {
-"base": 69.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E479672-000",
-"name": "Cashmere Short Cardigan",
-"price": 69.9,
-"url": "https://www.uniqlo.com/us/en/products/E479672-000/00"
-},
 "E479755-000": {
 "base": 39.9,
 "currency": "$",
@@ -2357,15 +2357,6 @@
 "name": "AIRism Cropped Leggings",
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E481780-000/00"
-},
-"E481897-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E481897-000",
-"name": "Short Socks | 3 Pairs",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E481897-000/00"
 },
 "E481930-000": {
 "base": 29.9,
@@ -3149,15 +3140,6 @@
 "name": "AIRism Cotton Mini Dress",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E483584-000/00"
-},
-"E483678-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E483678-000",
-"name": "Pokémon UT Graphic T-Shirt",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E483678-000/00"
 },
 "E483682-000": {
 "base": 9.9,
@@ -4671,24 +4653,6 @@
 "price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E486430-000/00"
 },
-"E486431-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E486431-000",
-"name": "Baby The Picture Book Collection Pajamas | Pooh",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E486431-000/00"
-},
-"E486432-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E486432-000",
-"name": "Baby The Picture Book Collection Pajamas | Pooh",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E486432-000/00"
-},
 "E486439-000": {
 "base": 12.9,
 "currency": "$",
@@ -5265,6 +5229,15 @@
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E486942-000/00"
 },
+"E486948-000": {
+"base": 5.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E486948-000",
+"name": "HEATTECH Fluffy Striped Socks",
+"price": 5.9,
+"url": "https://www.uniqlo.com/us/en/products/E486948-000/00"
+},
 "E486951-000": {
 "base": 7.9,
 "currency": "$",
@@ -5273,6 +5246,15 @@
 "name": "HEATTECH Wide Ribbed Knee High Socks",
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E486951-000/00"
+},
+"E486955-000": {
+"base": 5.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E486955-000",
+"name": "HEATTECH Socks",
+"price": 5.9,
+"url": "https://www.uniqlo.com/us/en/products/E486955-000/00"
 },
 "E486957-000": {
 "base": 7.9,
@@ -5346,15 +5328,6 @@
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E487027-000/00"
 },
-"E487029-000": {
-"base": 5.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487029-000",
-"name": "High-Rise Briefs | Flower",
-"price": 5.9,
-"url": "https://www.uniqlo.com/us/en/products/E487029-000/00"
-},
 "E487031-000": {
 "base": 7.9,
 "currency": "$",
@@ -5417,15 +5390,6 @@
 "name": "Bikini Briefs | Stripe",
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E487043-000/00"
-},
-"E487049-000": {
-"base": 5.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487049-000",
-"name": "Bikini Briefs | Flower",
-"price": 5.9,
-"url": "https://www.uniqlo.com/us/en/products/E487049-000/00"
 },
 "E487051-000": {
 "base": 7.9,
@@ -6534,14 +6498,14 @@
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E488083-000/00"
 },
-"E488084-000": {
-"base": 19.9,
+"E488088-000": {
+"base": 9.9,
 "currency": "$",
 "gender": "WOMEN",
-"id": "E488084-000",
-"name": "Pleated Chino Pants",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E488084-000/00"
+"id": "E488088-000",
+"name": "Shirring Top | Sleeveless",
+"price": 9.9,
+"url": "https://www.uniqlo.com/us/en/products/E488088-000/00"
 },
 "E488089-000": {
 "base": 19.9,
@@ -6643,13 +6607,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E488147-000/00"
 },
 "E488148-000": {
-"base": 7.9,
+"base": 5.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E488148-000",
 "name": "HEATTECH Socks | Cable",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E488148-000/00"
+"price": 5.9,
+"url": "https://www.uniqlo.com/us/en/products/E488148-000/01"
 },
 "E488149-000": {
 "base": 7.9,
@@ -6686,6 +6650,15 @@
 "name": "Ribbed Wide Easy Pants | Flower",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E488168-000/00"
+},
+"E488173-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E488173-000",
+"name": "Cotton Pajamas | Long Sleeve | Gingham Check",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E488173-000/00"
 },
 "E488181-000": {
 "base": 49.9,
@@ -6993,6 +6966,15 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E488571-000/00"
 },
+"E488644-000": {
+"base": 14.9,
+"currency": "$",
+"gender": "BABY",
+"id": "E488644-000",
+"name": "Baby The Picture Book Collection Pajamas | Caterpillar",
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E488644-000/00"
+},
 "E488645-000": {
 "base": 14.9,
 "currency": "$",
@@ -7136,15 +7118,6 @@
 "name": "Souffle Yarn Skipper Polo Sweater | Stripe",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488761-000/00"
-},
-"E488774-000": {
-"base": 49.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E488774-000",
-"name": "Windproof Fleece Jacket",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E488774-000/00"
 },
 "E488781-000": {
 "base": 19.9,
@@ -7920,15 +7893,6 @@
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E489344-000/00"
 },
-"E489367-000": {
-"base": 49.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E489367-000",
-"name": "Straight Jeans | Distressed",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E489367-000/00"
-},
 "E489368-000": {
 "base": 49.9,
 "currency": "$",
@@ -8045,6 +8009,15 @@
 "name": "Cotton Oversized Shirt | Striped",
 "price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E489408-000/00"
+},
+"E489409-000": {
+"base": 14.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E489409-000",
+"name": "Cotton Oversized Shirt | Striped",
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E489409-000/00"
 },
 "E489410-000": {
 "base": 129.9,
@@ -8739,6 +8712,42 @@
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E489984-000/00"
 },
+"E490141-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E490141-000",
+"name": "FINAL FANTASY 40TH UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E490141-000/00"
+},
+"E490142-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E490142-000",
+"name": "FINAL FANTASY 40TH UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E490142-000/00"
+},
+"E490143-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E490143-000",
+"name": "FINAL FANTASY 40TH UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E490143-000/00"
+},
+"E490144-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E490144-000",
+"name": "FINAL FANTASY 40TH UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E490144-000/00"
+},
 "E490277-000": {
 "base": 14.9,
 "currency": "$",
@@ -9379,13 +9388,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E491116-000/00"
 },
 "E491119-000": {
-"base": 29.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E491119-000",
 "name": "Sweat Half-Zip Pullover",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E491119-000/01"
+"price": 49.9,
+"url": "https://www.uniqlo.com/us/en/products/E491119-000/00"
 },
 "E491133-000": {
 "base": 29.9,
@@ -9512,6 +9521,15 @@
 "name": "CHIIKAWA UT Graphic T-Shirt",
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E491281-000/00"
+},
+"E491284-000": {
+"base": 14.9,
+"currency": "$",
+"gender": "KIDS",
+"id": "E491284-000",
+"name": "CHIIKAWA Sweatshirt",
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E491284-000/00"
 },
 "E491287-000": {
 "base": 14.9,
@@ -11808,6 +11826,15 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E494844-000/00"
 },
+"E494859-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E494859-000",
+"name": "FINAL FANTASY 40TH UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E494859-000/00"
+},
 "E494891-000": {
 "base": 4.9,
 "currency": "$",
@@ -11836,5 +11863,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E495975-000/00"
 }
 },
-"saved_at": 1797570986
+"saved_at": 1797592983
 }
