@@ -1792,13 +1792,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E478879-000/00"
 },
 "E478965-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E478965-000",
 "name": "HEATTECH Ultra Warm T-Shirt",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E478965-000/01"
+"price": 24.9,
+"url": "https://www.uniqlo.com/us/en/products/E478965-000/00"
 },
 "E479000-000": {
 "base": 29.9,
@@ -2800,13 +2800,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E482753-000/00"
 },
 "E482758-000": {
-"base": 19.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E482758-000",
 "name": "Wide Sweat Shorts",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E482758-000/01"
+"price": 39.9,
+"url": "https://www.uniqlo.com/us/en/products/E482758-000/00"
 },
 "E482766-000": {
 "base": 29.9,
@@ -3257,15 +3257,6 @@
 "name": "Premium Linen Skipper Collar 3/4 Sleeve Shirt | Striped",
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E483872-000/00"
-},
-"E483880-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E483880-000",
-"name": "Cotton Oversized Shirt",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E483880-000/00"
 },
 "E483888-000": {
 "base": 7.9,
@@ -4185,15 +4176,6 @@
 "price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E485767-000/00"
 },
-"E485768-000": {
-"base": 24.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E485768-000",
-"name": "Bold Square Sunglasses",
-"price": 24.9,
-"url": "https://www.uniqlo.com/us/en/products/E485768-000/00"
-},
 "E485770-000": {
 "base": 24.9,
 "currency": "$",
@@ -5112,15 +5094,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486814-000/00"
 },
-"E486818-000": {
-"base": 59.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E486818-000",
-"name": "Wool Blend Short Coat",
-"price": 59.9,
-"url": "https://www.uniqlo.com/us/en/products/E486818-000/00"
-},
 "E486821-000": {
 "base": 69.9,
 "currency": "$",
@@ -5724,15 +5697,6 @@
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E487257-000/00"
 },
-"E487258-000": {
-"base": 29.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E487258-000",
-"name": "Easy Wide Pants",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E487258-000/00"
-},
 "E487261-000": {
 "base": 59.9,
 "currency": "$",
@@ -6174,15 +6138,6 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E487832-000/00"
 },
-"E487842-000": {
-"base": 79.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E487842-000",
-"name": "Duffle Coat",
-"price": 79.9,
-"url": "https://www.uniqlo.com/us/en/products/E487842-000/00"
-},
 "E487846-000": {
 "base": 39.9,
 "currency": "$",
@@ -6587,15 +6542,6 @@
 "name": "Coated Cotton Shoulder Bag",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E488141-000/00"
-},
-"E488147-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488147-000",
-"name": "Cotton Wireless Bra | Triangle | Unlined",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E488147-000/00"
 },
 "E488148-000": {
 "base": 5.9,
@@ -7118,15 +7064,6 @@
 "name": "Souffle Yarn Skipper Polo Sweater | Stripe",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488761-000/00"
-},
-"E488762-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E488762-000",
-"name": "AIRism Cotton Striped T-Shirt",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E488762-000/00"
 },
 "E488774-000": {
 "base": 49.9,
@@ -8172,15 +8109,6 @@
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E489483-000/00"
 },
-"E489487-000": {
-"base": 39.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E489487-000",
-"name": "Pile Lined Fleece Blouson | Print",
-"price": 39.9,
-"url": "https://www.uniqlo.com/us/en/products/E489487-000/00"
-},
 "E489492-000": {
 "base": 49.9,
 "currency": "$",
@@ -8432,15 +8360,6 @@
 "name": "Ribbed Wide Easy Pants | Tall",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E489685-000/00"
-},
-"E489686-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E489686-000",
-"name": "Ribbed Wide Easy Pants | Stripe | Tall",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E489686-000/00"
 },
 "E489687-000": {
 "base": 29.9,
@@ -11908,5 +11827,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E495975-000/00"
 }
 },
-"saved_at": 1797642984
+"saved_at": 1797660964
 }
