@@ -2737,13 +2737,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E482661-000/01"
 },
 "E482662-000": {
-"base": 14.9,
+"base": 29.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E482662-000",
 "name": "Relax Wireless Bra",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E482662-000/01"
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E482662-000/00"
 },
 "E482722-000": {
 "base": 12.9,
@@ -4059,6 +4059,15 @@
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E485671-000/00"
 },
+"E485673-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E485673-000",
+"name": "Shirring Boat Neck Sleeveless T-Shirt",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E485673-000/00"
+},
 "E485679-000": {
 "base": 49.9,
 "currency": "$",
@@ -4076,15 +4085,6 @@
 "name": "Super Non-Iron Jersey Slim Shirt | Regular Collar | Striped",
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E485693-000/00"
-},
-"E485717-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E485717-000",
-"name": "Pointelle Cardigan | Printed",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E485717-000/00"
 },
 "E485735-000": {
 "base": 59.9,
@@ -4472,6 +4472,15 @@
 "name": "KAWS UNIVERSE Sweatshirt",
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E486296-000/00"
+},
+"E486316-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E486316-000",
+"name": "Flannel Easy Pants",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E486316-000/00"
 },
 "E486317-000": {
 "base": 29.9,
@@ -5742,15 +5751,6 @@
 "price": 129.9,
 "url": "https://www.uniqlo.com/us/en/products/E487420-000/00"
 },
-"E487423-000": {
-"base": 129.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487423-000",
-"name": "Double Face Relaxed Long Coat",
-"price": 129.9,
-"url": "https://www.uniqlo.com/us/en/products/E487423-000/00"
-},
 "E487424-000": {
 "base": 99.9,
 "currency": "$",
@@ -6093,14 +6093,14 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E487832-000/00"
 },
-"E487846-000": {
-"base": 39.9,
+"E487842-000": {
+"base": 79.9,
 "currency": "$",
-"gender": "WOMEN",
-"id": "E487846-000",
-"name": "Coated Relaxed Shirt Jacket",
-"price": 39.9,
-"url": "https://www.uniqlo.com/us/en/products/E487846-000/00"
+"gender": "UNISEX",
+"id": "E487842-000",
+"name": "Duffle Coat",
+"price": 79.9,
+"url": "https://www.uniqlo.com/us/en/products/E487842-000/00"
 },
 "E487851-000": {
 "base": 29.9,
@@ -6974,15 +6974,6 @@
 "name": "Zip-Up Short Jacket | Denim",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E488787-000/00"
-},
-"E488788-000": {
-"base": 79.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488788-000",
-"name": "Double Face Tailored Jacket | Check",
-"price": 79.9,
-"url": "https://www.uniqlo.com/us/en/products/E488788-000/00"
 },
 "E488789-000": {
 "base": 29.9,
@@ -10890,15 +10881,6 @@
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E493422-000/00"
 },
-"E493429-000": {
-"base": 29.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E493429-000",
-"name": "High Rise Wide Jeans | Short",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E493429-000/00"
-},
 "E493477-000": {
 "base": 49.9,
 "currency": "$",
@@ -11314,13 +11296,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E494071-000/00"
 },
 "E494100-000": {
-"base": 49.9,
+"base": 29.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E494100-000",
 "name": "Baggy Barrel Jeans",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E494100-000/00"
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E494100-000/01"
 },
 "E494382-000": {
 "base": 39.9,
@@ -11674,5 +11656,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E495975-000/00"
 }
 },
-"saved_at": 1797753925
+"saved_at": 1797777044
 }
