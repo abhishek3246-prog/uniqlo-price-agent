@@ -1044,15 +1044,6 @@
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E470187-000/01"
 },
-"E470836-002": {
-"base": 7.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E470836-002",
-"name": "Baby Socks | 3 Pairs",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E470836-002/00"
-},
 "E470960-000": {
 "base": 4.9,
 "currency": "$",
@@ -1998,15 +1989,6 @@
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E479620-000/00"
 },
-"E479751-000": {
-"base": 39.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E479751-000",
-"name": "PUFFTECH Jacket | 2025 Version",
-"price": 39.9,
-"url": "https://www.uniqlo.com/us/en/products/E479751-000/00"
-},
 "E479755-000": {
 "base": 39.9,
 "currency": "$",
@@ -2357,15 +2339,6 @@
 "name": "Baby Leggings | Printed",
 "price": 5.9,
 "url": "https://www.uniqlo.com/us/en/products/E481881-000/00"
-},
-"E481898-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E481898-000",
-"name": "Baby Socks | 3 Pairs",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E481898-000/00"
 },
 "E481930-000": {
 "base": 29.9,
@@ -6858,6 +6831,15 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488694-000/00"
 },
+"E488723-000": {
+"base": 59.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E488723-000",
+"name": "Faux Fur Hooded Jacket",
+"price": 59.9,
+"url": "https://www.uniqlo.com/us/en/products/E488723-000/00"
+},
 "E488728-000": {
 "base": 29.9,
 "currency": "$",
@@ -6947,15 +6929,6 @@
 "name": "Souffle Yarn Skipper Polo Sweater | Stripe",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488761-000/00"
-},
-"E488774-000": {
-"base": 49.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E488774-000",
-"name": "Windproof Fleece Jacket",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E488774-000/00"
 },
 "E488781-000": {
 "base": 19.9,
@@ -7325,15 +7298,6 @@
 "name": "Baby Long Sleeve T-Shirt | Multi-striped",
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E489012-000/00"
-},
-"E489013-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E489013-000",
-"name": "DRY-EX T-Shirt | Color Block",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E489013-000/00"
 },
 "E489021-000": {
 "base": 7.9,
@@ -11953,5 +11917,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798216406
+"saved_at": 1798235820
 }
