@@ -4060,13 +4060,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E485671-000/00"
 },
 "E485679-000": {
-"base": 19.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E485679-000",
 "name": "Slim Straight Jeans",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E485679-000/01"
+"price": 39.9,
+"url": "https://www.uniqlo.com/us/en/products/E485679-000/00"
 },
 "E485693-000": {
 "base": 49.9,
@@ -6057,15 +6057,6 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E487832-000/00"
 },
-"E487851-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487851-000",
-"name": "Corduroy Volume Pants",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E487851-000/00"
-},
 "E487855-000": {
 "base": 79.9,
 "currency": "$",
@@ -6830,15 +6821,6 @@
 "name": "Denim Culottes",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488694-000/00"
-},
-"E488723-000": {
-"base": 59.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488723-000",
-"name": "Faux Fur Hooded Jacket",
-"price": 59.9,
-"url": "https://www.uniqlo.com/us/en/products/E488723-000/00"
 },
 "E488728-000": {
 "base": 29.9,
@@ -11259,15 +11241,6 @@
 "price": 12.9,
 "url": "https://www.uniqlo.com/us/en/products/E493592-000/00"
 },
-"E493601-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E493601-000",
-"name": "HEATTECH High Socks",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E493601-000/00"
-},
 "E493647-000": {
 "base": 24.9,
 "currency": "$",
@@ -11917,5 +11890,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798235820
+"saved_at": 1798251567
 }
