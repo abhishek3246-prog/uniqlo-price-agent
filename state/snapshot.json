@@ -3888,15 +3888,6 @@
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E485435-000/00"
 },
-"E485436-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E485436-000",
-"name": "Stretch Cotton Shorts | 3 Pairs | Flower",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E485436-000/00"
-},
 "E485446-000": {
 "base": 19.9,
 "currency": "$",
@@ -4626,15 +4617,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486444-000/00"
 },
-"E486447-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E486447-000",
-"name": "Baby HEATTECH Cotton Leggings",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E486447-000/00"
-},
 "E486467-000": {
 "base": 49.9,
 "currency": "$",
@@ -5328,15 +5310,6 @@
 "price": 5.9,
 "url": "https://www.uniqlo.com/us/en/products/E487045-000/00"
 },
-"E487047-000": {
-"base": 5.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487047-000",
-"name": "Bikini Briefs | Dot",
-"price": 5.9,
-"url": "https://www.uniqlo.com/us/en/products/E487047-000/00"
-},
 "E487049-000": {
 "base": 5.9,
 "currency": "$",
@@ -6029,6 +6002,15 @@
 "name": "HEATTECH Lined Gloves | Skinny",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E487802-000/00"
+},
+"E487803-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E487803-000",
+"name": "HEATTECH Lined Mittens | Souffle Yarn",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E487803-000/00"
 },
 "E487806-000": {
 "base": 29.9,
@@ -7929,15 +7911,6 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E489509-000/00"
 },
-"E489528-000": {
-"base": 5.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E489528-000",
-"name": "Baby The Picture Book Collection Long Sleeve Bodysuit | Caterpillar",
-"price": 5.9,
-"url": "https://www.uniqlo.com/us/en/products/E489528-000/00"
-},
 "E489565-000": {
 "base": 49.9,
 "currency": "$",
@@ -9332,15 +9305,6 @@
 "name": "PEANUTS Coach Jacket",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E491320-001/00"
-},
-"E491320-002": {
-"base": 19.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E491320-002",
-"name": "PEANUTS Coach Jacket",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E491320-002/00"
 },
 "E491321-000": {
 "base": 29.9,
@@ -11890,5 +11854,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798251567
+"saved_at": 1798278766
 }
