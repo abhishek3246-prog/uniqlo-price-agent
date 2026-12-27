@@ -1333,13 +1333,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E475053-000/01"
 },
 "E475344-000": {
-"base": 19.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E475344-000",
 "name": "Jersey Barrel Pants",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E475344-000/01"
+"price": 49.9,
+"url": "https://www.uniqlo.com/us/en/products/E475344-000/00"
 },
 "E475367-000": {
 "base": 19.9,
@@ -2719,13 +2719,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E482661-000/01"
 },
 "E482662-000": {
-"base": 19.9,
+"base": 14.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E482662-000",
 "name": "Relax Wireless Bra",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E482662-000/00"
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E482662-000/01"
 },
 "E482722-000": {
 "base": 12.9,
@@ -3104,15 +3104,6 @@
 "name": "AIRism Cotton Mini Dress",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E483584-000/00"
-},
-"E483678-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E483678-000",
-"name": "Pokémon UT Graphic T-Shirt",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E483678-000/00"
 },
 "E483682-000": {
 "base": 9.9,
@@ -3725,6 +3716,15 @@
 "name": "Socks | 3 Pairs | Cable",
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E485250-000/00"
+},
+"E485265-000": {
+"base": 14.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E485265-000",
+"name": "Oxford Boxy Cropped Shirt | Striped",
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E485265-000/00"
 },
 "E485306-000": {
 "base": 19.9,
@@ -4922,6 +4922,15 @@
 "name": "Cashmere Knitted Beanie",
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E486755-000/00"
+},
+"E486756-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "UNISEX",
+"id": "E486756-000",
+"name": "HEATTECH Cable Knit Beanie",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E486756-000/00"
 },
 "E486757-000": {
 "base": 29.9,
@@ -6146,6 +6155,15 @@
 "name": "Pleated Skort",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E488008-000/00"
+},
+"E488009-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E488009-000",
+"name": "Wrap Skort",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E488009-000/00"
 },
 "E488009-001": {
 "base": 19.9,
@@ -11746,5 +11764,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798400604
+"saved_at": 1798415384
 }
