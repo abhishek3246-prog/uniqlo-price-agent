@@ -1063,13 +1063,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E471601-000/01"
 },
 "E471808-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E471808-000",
 "name": "Sweat Oversized Pullover Hoodie",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E471808-000/00"
+"price": 39.9,
+"url": "https://www.uniqlo.com/us/en/products/E471808-000/01"
 },
 "E471809-000": {
 "base": 49.9,
@@ -1333,13 +1333,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E475053-000/01"
 },
 "E475344-000": {
-"base": 19.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E475344-000",
 "name": "Jersey Barrel Pants",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E475344-000/01"
+"price": 49.9,
+"url": "https://www.uniqlo.com/us/en/products/E475344-000/00"
 },
 "E475367-000": {
 "base": 19.9,
@@ -4050,6 +4050,15 @@
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E485671-000/00"
 },
+"E485673-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E485673-000",
+"name": "Shirring Boat Neck Sleeveless T-Shirt",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E485673-000/00"
+},
 "E485679-000": {
 "base": 39.9,
 "currency": "$",
@@ -4112,15 +4121,6 @@
 "name": "Flat Top Sunglasses",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E485763-000/00"
-},
-"E485764-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E485764-000",
-"name": "Big Square Sunglasses",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E485764-000/00"
 },
 "E485767-000": {
 "base": 24.9,
@@ -6012,6 +6012,15 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E487803-000/00"
 },
+"E487804-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E487804-000",
+"name": "HEATTECH Lined Gloves | Faux Suede",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E487804-000/00"
+},
 "E487806-000": {
 "base": 29.9,
 "currency": "$",
@@ -6200,15 +6209,6 @@
 "name": "Pleated Skort",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E488008-000/00"
-},
-"E488009-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488009-000",
-"name": "Wrap Skort",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E488009-000/00"
 },
 "E488009-001": {
 "base": 19.9,
@@ -11836,5 +11836,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798355415
+"saved_at": 1798381898
 }
