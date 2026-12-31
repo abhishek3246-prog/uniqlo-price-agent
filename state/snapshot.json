@@ -883,13 +883,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E469292-000/01"
 },
 "E469410-000": {
-"base": 29.9,
+"base": 49.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E469410-000",
 "name": "Merino Sweater",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E469410-000/01"
+"price": 49.9,
+"url": "https://www.uniqlo.com/us/en/products/E469410-000/00"
 },
 "E469411-000": {
 "base": 29.9,
@@ -3753,15 +3753,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E485342-000/00"
 },
-"E485389-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E485389-000",
-"name": "Boxer Briefs | 3 Pairs | Striped",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E485389-000/00"
-},
 "E485393-000": {
 "base": 9.9,
 "currency": "$",
@@ -4032,15 +4023,6 @@
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E485693-000/00"
 },
-"E485717-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E485717-000",
-"name": "Pointelle Cardigan | Printed",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E485717-000/00"
-},
 "E485735-000": {
 "base": 59.9,
 "currency": "$",
@@ -4195,13 +4177,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E486116-000/00"
 },
 "E486117-000": {
-"base": 19.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486117-000",
 "name": "Sweatshirt",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E486117-000/01"
+"price": 39.9,
+"url": "https://www.uniqlo.com/us/en/products/E486117-000/00"
 },
 "E486119-000": {
 "base": 19.9,
@@ -4427,6 +4409,15 @@
 "name": "Washable Knit V-Neck Sweater | Smooth",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486320-000/00"
+},
+"E486336-000": {
+"base": 14.9,
+"currency": "$",
+"gender": "BABY",
+"id": "E486336-000",
+"name": "Baby Ribbed One Piece Outfit | Long Sleeve | Striped",
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E486336-000/00"
 },
 "E486349-000": {
 "base": 7.9,
@@ -4761,15 +4752,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486610-000/00"
 },
-"E486612-000": {
-"base": 29.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E486612-000",
-"name": "Denim Shirt",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E486612-000/00"
-},
 "E486614-000": {
 "base": 19.9,
 "currency": "$",
@@ -5005,13 +4987,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E486877-000/00"
 },
 "E486897-000": {
-"base": 3.9,
+"base": 4.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E486897-000",
 "name": "Socks | Bi-color",
-"price": 3.9,
-"url": "https://www.uniqlo.com/us/en/products/E486897-000/01"
+"price": 4.9,
+"url": "https://www.uniqlo.com/us/en/products/E486897-000/00"
 },
 "E486910-000": {
 "base": 4.9,
@@ -5571,6 +5553,15 @@
 "price": 79.9,
 "url": "https://www.uniqlo.com/us/en/products/E487328-000/01"
 },
+"E487337-000": {
+"base": 14.9,
+"currency": "$",
+"gender": "KIDS",
+"id": "E487337-000",
+"name": "PEANUTS DRY Sweatshirt",
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E487337-000/00"
+},
 "E487348-000": {
 "base": 49.9,
 "currency": "$",
@@ -5841,15 +5832,6 @@
 "price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E487579-000/00"
 },
-"E487585-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487585-000",
-"name": "Button Up Sweat Pullover",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E487585-000/00"
-},
 "E487589-000": {
 "base": 19.9,
 "currency": "$",
@@ -5975,15 +5957,6 @@
 "name": "Windproof Stand Blouson",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E487832-000/00"
-},
-"E487845-000": {
-"base": 29.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E487845-000",
-"name": "Padded Corduroy Vest",
-"price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E487845-000/00"
 },
 "E487855-000": {
 "base": 79.9,
@@ -6380,15 +6353,6 @@
 "name": "Knitted Jacket",
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E488181-000/00"
-},
-"E488182-000": {
-"base": 9.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E488182-000",
-"name": "Long Shirt | Check",
-"price": 9.9,
-"url": "https://www.uniqlo.com/us/en/products/E488182-000/00"
 },
 "E488193-000": {
 "base": 14.9,
@@ -9081,15 +9045,6 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E491077-000/00"
 },
-"E491087-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E491087-000",
-"name": "Pleated Barrel Pants",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E491087-000/00"
-},
 "E491088-000": {
 "base": 19.9,
 "currency": "$",
@@ -9170,6 +9125,15 @@
 "name": "NY POP ART UT Graphic T-Shirt | Keith Haring",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E491134-000/00"
+},
+"E491136-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E491136-000",
+"name": "California Collective UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E491136-000/00"
 },
 "E491138-000": {
 "base": 29.9,
@@ -10305,15 +10269,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E492483-000/00"
 },
-"E492484-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E492484-000",
-"name": "Sheer T-Shirt | Long Sleeve",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E492484-000/00"
-},
 "E492490-000": {
 "base": 29.9,
 "currency": "$",
@@ -10358,6 +10313,33 @@
 "name": "NY POP ART UT Graphic T-Shirt | Andy Warhol",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E492505-000/00"
+},
+"E492509-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E492509-000",
+"name": "California Collective UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E492509-000/00"
+},
+"E492510-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E492510-000",
+"name": "California Collective UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E492510-000/00"
+},
+"E492511-000": {
+"base": 29.9,
+"currency": "$",
+"gender": "MEN",
+"id": "E492511-000",
+"name": "California Collective UT Graphic T-Shirt",
+"price": 29.9,
+"url": "https://www.uniqlo.com/us/en/products/E492511-000/00"
 },
 "E492512-000": {
 "base": 29.9,
@@ -10790,6 +10772,15 @@
 "name": "KAWS UNIVERSE Sweatshirt",
 "price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E492991-000/00"
+},
+"E492992-000": {
+"base": 14.9,
+"currency": "$",
+"gender": "KIDS",
+"id": "E492992-000",
+"name": "KAWS UNIVERSE Sweatshirt",
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E492992-000/00"
 },
 "E492993-000": {
 "base": 14.9,
@@ -12007,5 +11998,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798674831
+"saved_at": 1798684749
 }
