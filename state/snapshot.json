@@ -34,7 +34,7 @@
 "id": "E439661-000",
 "name": "Woven Trunks | Broadcloth",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E439661-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E439661-000/01"
 },
 "E441897-000": {
 "base": 4.9,
@@ -133,7 +133,7 @@
 "id": "E450543-000",
 "name": "Cashmere Sweater",
 "price": 69.9,
-"url": "https://www.uniqlo.com/us/en/products/E450543-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E450543-000/01"
 },
 "E450544-000": {
 "base": 79.9,
@@ -331,7 +331,7 @@
 "id": "E457267-000",
 "name": "Mesh Pile Short Socks",
 "price": 4.9,
-"url": "https://www.uniqlo.com/us/en/products/E457267-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E457267-000/01"
 },
 "E457288-000": {
 "base": 4.9,
@@ -547,7 +547,7 @@
 "id": "E462216-000",
 "name": "Ribbed Short Socks",
 "price": 4.9,
-"url": "https://www.uniqlo.com/us/en/products/E462216-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E462216-000/01"
 },
 "E462220-000": {
 "base": 4.9,
@@ -574,7 +574,7 @@
 "id": "E462236-000",
 "name": "HEATTECH Pile Lined Half Socks",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E462236-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E462236-000/01"
 },
 "E462237-000": {
 "base": 7.9,
@@ -583,7 +583,7 @@
 "id": "E462237-000",
 "name": "HEATTECH Pile Lined Socks",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E462237-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E462237-000/01"
 },
 "E462336-000": {
 "base": 49.9,
@@ -664,7 +664,7 @@
 "id": "E464329-000",
 "name": "HEATTECH Wide Ribbed Socks",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E464329-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E464329-000/01"
 },
 "E464384-000": {
 "base": 12.9,
@@ -754,15 +754,15 @@
 "id": "E465734-000",
 "name": "Cashmere Sweater",
 "price": 69.9,
-"url": "https://www.uniqlo.com/us/en/products/E465734-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E465734-000/01"
 },
 "E465734-001": {
-"base": 69.9,
+"base": 99.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E465734-001",
 "name": "Cashmere Sweater",
-"price": 69.9,
+"price": 99.9,
 "url": "https://www.uniqlo.com/us/en/products/E465734-001/00"
 },
 "E465735-000": {
@@ -925,7 +925,7 @@
 "id": "E469740-000",
 "name": "HEATTECH T-Shirt | Scoop Neck",
 "price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E469740-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E469740-000/01"
 },
 "E469742-000": {
 "base": 14.9,
@@ -934,7 +934,7 @@
 "id": "E469742-000",
 "name": "HEATTECH T-Shirt",
 "price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E469742-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E469742-000/01"
 },
 "E469765-000": {
 "base": 19.9,
@@ -1035,6 +1035,15 @@
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E470187-000/01"
 },
+"E470836-003": {
+"base": 7.9,
+"currency": "$",
+"gender": "BABY",
+"id": "E470836-003",
+"name": "Baby Socks | 3 Pairs",
+"price": 7.9,
+"url": "https://www.uniqlo.com/us/en/products/E470836-003/00"
+},
 "E470960-000": {
 "base": 4.9,
 "currency": "$",
@@ -1123,7 +1132,7 @@
 "id": "E471968-000",
 "name": "Pile Half Socks",
 "price": 4.9,
-"url": "https://www.uniqlo.com/us/en/products/E471968-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E471968-000/01"
 },
 "E471972-000": {
 "base": 4.9,
@@ -1475,15 +1484,6 @@
 "name": "Slouchy Socks | 3 Pairs",
 "price": 12.9,
 "url": "https://www.uniqlo.com/us/en/products/E477074-000/00"
-},
-"E477153-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E477153-000",
-"name": "EZY Ultra Stretch Jeans | Tall",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E477153-000/00"
 },
 "E477177-000": {
 "base": 29.9,
@@ -1906,7 +1906,7 @@
 "id": "E479487-000",
 "name": "Woven Trunks | Striped",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E479487-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E479487-000/01"
 },
 "E479488-000": {
 "base": 7.9,
@@ -1915,7 +1915,7 @@
 "id": "E479488-000",
 "name": "Woven Trunks | Checked",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E479488-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E479488-000/01"
 },
 "E479502-000": {
 "base": 7.9,
@@ -1924,7 +1924,7 @@
 "id": "E479502-000",
 "name": "Cotton Low Rise Boxer Briefs",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E479502-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E479502-000/01"
 },
 "E479525-000": {
 "base": 34.9,
@@ -1951,7 +1951,7 @@
 "id": "E479546-000",
 "name": "Sports Half Socks",
 "price": 4.9,
-"url": "https://www.uniqlo.com/us/en/products/E479546-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E479546-000/01"
 },
 "E479620-000": {
 "base": 29.9,
@@ -2563,7 +2563,7 @@
 "id": "E482321-000",
 "name": "Washable 3D Knit Sweater",
 "price": 29.9,
-"url": "https://www.uniqlo.com/us/en/products/E482321-000/01"
+"url": "https://www.uniqlo.com/us/en/products/E482321-000/02"
 },
 "E482325-000": {
 "base": 29.9,
@@ -3753,6 +3753,15 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E485342-000/00"
 },
+"E485389-000": {
+"base": 9.9,
+"currency": "$",
+"gender": "KIDS",
+"id": "E485389-000",
+"name": "Boxer Briefs | 3 Pairs | Striped",
+"price": 9.9,
+"url": "https://www.uniqlo.com/us/en/products/E485389-000/00"
+},
 "E485393-000": {
 "base": 9.9,
 "currency": "$",
@@ -4104,15 +4113,6 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E486071-000/00"
 },
-"E486078-000": {
-"base": 39.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E486078-000",
-"name": "Souffle Yarn Half-Zip Sweater",
-"price": 39.9,
-"url": "https://www.uniqlo.com/us/en/products/E486078-000/00"
-},
 "E486080-000": {
 "base": 29.9,
 "currency": "$",
@@ -4186,13 +4186,13 @@
 "url": "https://www.uniqlo.com/us/en/products/E486117-000/00"
 },
 "E486119-000": {
-"base": 19.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486119-000",
 "name": "Sweat Full-Zip Hoodie",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E486119-000/01"
+"price": 49.9,
+"url": "https://www.uniqlo.com/us/en/products/E486119-000/00"
 },
 "E486120-000": {
 "base": 39.9,
@@ -5607,15 +5607,6 @@
 "price": 129.9,
 "url": "https://www.uniqlo.com/us/en/products/E487420-000/00"
 },
-"E487423-000": {
-"base": 129.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487423-000",
-"name": "Double Face Relaxed Long Coat",
-"price": 129.9,
-"url": "https://www.uniqlo.com/us/en/products/E487423-000/00"
-},
 "E487424-000": {
 "base": 79.9,
 "currency": "$",
@@ -5750,15 +5741,6 @@
 "name": "Padded Utility Short Jacket",
 "price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E487518-000/00"
-},
-"E487520-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487520-000",
-"name": "Wool Cashmere Vest",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E487520-000/00"
 },
 "E487526-000": {
 "base": 39.9,
@@ -5940,15 +5922,6 @@
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E487806-000/00"
 },
-"E487830-000": {
-"base": 49.9,
-"currency": "$",
-"gender": "WOMEN",
-"id": "E487830-000",
-"name": "Faux Shearling Short Coat",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E487830-000/00"
-},
 "E487832-000": {
 "base": 29.9,
 "currency": "$",
@@ -6092,15 +6065,6 @@
 "name": "Mickey&Friends Sweatshirt",
 "price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E488005-000/00"
-},
-"E488006-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E488006-000",
-"name": "Mickey&Friends Sweatshirt",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E488006-000/00"
 },
 "E488007-000": {
 "base": 14.9,
@@ -6271,7 +6235,7 @@
 "id": "E488106-000",
 "name": "Sports Half Socks",
 "price": 4.9,
-"url": "https://www.uniqlo.com/us/en/products/E488106-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E488106-000/01"
 },
 "E488109-000": {
 "base": 7.9,
@@ -6570,15 +6534,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488426-000/00"
 },
-"E488441-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E488441-000",
-"name": "Wool Cashmere Stole",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E488441-000/00"
-},
 "E488462-000": {
 "base": 19.9,
 "currency": "$",
@@ -6768,15 +6723,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488761-000/00"
 },
-"E488774-000": {
-"base": 49.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E488774-000",
-"name": "Windproof Fleece Jacket",
-"price": 49.9,
-"url": "https://www.uniqlo.com/us/en/products/E488774-000/00"
-},
 "E488781-000": {
 "base": 19.9,
 "currency": "$",
@@ -6902,15 +6848,6 @@
 "name": "HEATTECH Mittens | Padded",
 "price": 9.9,
 "url": "https://www.uniqlo.com/us/en/products/E488817-000/00"
-},
-"E488826-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "BABY",
-"id": "E488826-000",
-"name": "Baby Long Sleeve T-Shirt | Embroidery",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E488826-000/00"
 },
 "E488830-000": {
 "base": 99.9,
@@ -7126,7 +7063,7 @@
 "id": "E489021-000",
 "name": "Woven Trunks | Dot",
 "price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E489021-000/00"
+"url": "https://www.uniqlo.com/us/en/products/E489021-000/01"
 },
 "E489026-000": {
 "base": 49.9,
@@ -7604,15 +7541,6 @@
 "name": "Seamless Down Short Coat",
 "price": 99.9,
 "url": "https://www.uniqlo.com/us/en/products/E489410-000/00"
-},
-"E489414-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E489414-000",
-"name": "Monchhichi UT Graphic T-Shirt",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E489414-000/00"
 },
 "E489415-000": {
 "base": 29.9,
@@ -9045,6 +8973,15 @@
 "price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E491077-000/00"
 },
+"E491087-000": {
+"base": 19.9,
+"currency": "$",
+"gender": "WOMEN",
+"id": "E491087-000",
+"name": "Pleated Barrel Pants",
+"price": 19.9,
+"url": "https://www.uniqlo.com/us/en/products/E491087-000/00"
+},
 "E491088-000": {
 "base": 19.9,
 "currency": "$",
@@ -9287,15 +9224,6 @@
 "name": "PEANUTS Coach Jacket",
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E491320-001/00"
-},
-"E491320-002": {
-"base": 19.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E491320-002",
-"name": "PEANUTS Coach Jacket",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E491320-002/00"
 },
 "E491321-000": {
 "base": 19.9,
@@ -11998,5 +11926,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798684749
+"saved_at": 1798714059
 }
