@@ -82,12 +82,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E450179-000/01"
 },
 "E450195-000": {
-"base": 29.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E450195-000",
 "name": "Fleece Full-Zip Jacket",
-"price": 29.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E450195-000/00"
 },
 "E450251-000": {
@@ -127,21 +127,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E450535-000/01"
 },
 "E450543-000": {
-"base": 69.9,
+"base": 79.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E450543-000",
 "name": "Cashmere Sweater",
-"price": 69.9,
+"price": 79.9,
 "url": "https://www.uniqlo.com/us/en/products/E450543-000/00"
 },
 "E450544-000": {
-"base": 79.9,
+"base": 59.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E450544-000",
 "name": "Cashmere Turtleneck Sweater",
-"price": 79.9,
+"price": 59.9,
 "url": "https://www.uniqlo.com/us/en/products/E450544-000/00"
 },
 "E452029-000": {
@@ -478,30 +478,30 @@
 "url": "https://www.uniqlo.com/us/en/products/E460939-000/00"
 },
 "E461001-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E461001-000",
 "name": "HEATTECH T-Shirt | Short Sleeve",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E461001-000/00"
 },
 "E461003-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E461003-000",
 "name": "HEATTECH T-Shirt",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E461003-000/00"
 },
 "E461013-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E461013-000",
 "name": "HEATTECH Tights",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E461013-000/00"
 },
 "E461325-000": {
@@ -694,21 +694,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E464392-000/00"
 },
 "E465185-000": {
-"base": 24.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E465185-000",
 "name": "AIRism Cotton Oversized T-Shirt | Half-Sleeve",
-"price": 24.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E465185-000/00"
 },
 "E465185-001": {
-"base": 24.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E465185-001",
 "name": "AIRism Cotton Oversized T-Shirt | Half-Sleeve",
-"price": 24.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E465185-001/00"
 },
 "E465187-000": {
@@ -748,21 +748,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E465484-000/00"
 },
 "E465734-000": {
-"base": 69.9,
+"base": 79.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E465734-000",
 "name": "Cashmere Sweater",
-"price": 69.9,
+"price": 79.9,
 "url": "https://www.uniqlo.com/us/en/products/E465734-000/00"
 },
 "E465734-001": {
-"base": 69.9,
+"base": 79.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E465734-001",
 "name": "Cashmere Sweater",
-"price": 69.9,
+"price": 79.9,
 "url": "https://www.uniqlo.com/us/en/products/E465734-001/00"
 },
 "E465735-000": {
@@ -873,15 +873,6 @@
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E468495-000/00"
 },
-"E469292-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E469292-000",
-"name": "Pocketable UV Protection Parka",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E469292-000/01"
-},
 "E469410-000": {
 "base": 49.9,
 "currency": "$",
@@ -919,21 +910,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E469700-000/00"
 },
 "E469740-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E469740-000",
 "name": "HEATTECH T-Shirt | Scoop Neck",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E469740-000/00"
 },
 "E469742-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E469742-000",
 "name": "HEATTECH T-Shirt",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E469742-000/00"
 },
 "E469765-000": {
@@ -946,12 +937,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E469765-000/01"
 },
 "E469836-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E469836-000",
 "name": "HEATTECH Leggings",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E469836-000/00"
 },
 "E469863-000": {
@@ -973,12 +964,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E469871-000/00"
 },
 "E469956-000": {
-"base": 29.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E469956-000",
 "name": "Fleece Full-Zip Jacket | Color Block",
-"price": 29.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E469956-000/00"
 },
 "E469996-000": {
@@ -1018,21 +1009,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E470143-000/00"
 },
 "E470182-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E470182-000",
 "name": "Flannel Shirt",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E470182-000/01"
 },
 "E470187-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E470187-000",
 "name": "Flannel Checked Shirt",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E470187-000/01"
 },
 "E470836-003": {
@@ -1315,12 +1306,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E474244-000/00"
 },
 "E474481-000": {
-"base": 29.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E474481-000",
 "name": "Ultra Stretch Active Wide Pants",
-"price": 29.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E474481-000/00"
 },
 "E474592-000": {
@@ -1522,12 +1513,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E477753-000/00"
 },
 "E477980-000": {
-"base": 19.9,
+"base": 29.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E477980-000",
 "name": "Wireless Bra | 3D Hold | 2025 Version",
-"price": 19.9,
+"price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E477980-000/00"
 },
 "E478003-000": {
@@ -1585,12 +1576,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E478140-000/00"
 },
 "E478168-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "KIDS",
 "id": "E478168-000",
 "name": "Fluffy Yarn Fleece Full-Zip Jacket",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E478168-000/00"
 },
 "E478174-000": {
@@ -1630,12 +1621,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E478306-000/00"
 },
 "E478432-000": {
-"base": 9.9,
+"base": 7.9,
 "currency": "$",
 "gender": "BABY",
 "id": "E478432-000",
 "name": "Baby Fleece Leggings",
-"price": 9.9,
+"price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E478432-000/00"
 },
 "E478444-000": {
@@ -1702,12 +1693,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E478628-000/00"
 },
 "E478634-000": {
-"base": 19.9,
+"base": 14.9,
 "currency": "$",
 "gender": "KIDS",
 "id": "E478634-000",
 "name": "HEATTECH Ultra Warm T-Shirt",
-"price": 19.9,
+"price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E478634-000/00"
 },
 "E478637-000": {
@@ -1720,12 +1711,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E478637-000/00"
 },
 "E478652-000": {
-"base": 19.9,
+"base": 14.9,
 "currency": "$",
 "gender": "KIDS",
 "id": "E478652-000",
 "name": "HEATTECH Ultra Warm Leggings",
-"price": 19.9,
+"price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E478652-000/00"
 },
 "E478657-000": {
@@ -1747,21 +1738,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E478670-000/00"
 },
 "E478879-000": {
-"base": 9.9,
+"base": 7.9,
 "currency": "$",
 "gender": "BABY",
 "id": "E478879-000",
 "name": "Baby Fleece Leggings | Corduroy Like",
-"price": 9.9,
+"price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E478879-000/00"
 },
 "E478965-000": {
-"base": 34.9,
+"base": 24.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E478965-000",
 "name": "HEATTECH Ultra Warm T-Shirt",
-"price": 34.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E478965-000/00"
 },
 "E479000-000": {
@@ -1810,12 +1801,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E479073-000/00"
 },
 "E479134-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E479134-000",
 "name": "Stretch Easy Ankle Pants",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E479134-000/00"
 },
 "E479182-000": {
@@ -1927,21 +1918,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E479502-000/00"
 },
 "E479525-000": {
-"base": 34.9,
+"base": 24.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E479525-000",
 "name": "HEATTECH Ultra Warm T-Shirt",
-"price": 34.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E479525-000/00"
 },
 "E479538-000": {
-"base": 34.9,
+"base": 24.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E479538-000",
 "name": "HEATTECH Ultra Warm Tights",
-"price": 34.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E479538-000/00"
 },
 "E479546-000": {
@@ -2008,12 +1999,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E479996-000/00"
 },
 "E480045-000": {
-"base": 129.9,
+"base": 99.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E480045-000",
 "name": "Hybrid Down Parka",
-"price": 129.9,
+"price": 99.9,
 "url": "https://www.uniqlo.com/us/en/products/E480045-000/00"
 },
 "E480054-000": {
@@ -2098,12 +2089,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E480732-000/00"
 },
 "E480740-000": {
-"base": 39.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E480740-000",
 "name": "Baggy Barrel Jeans | Short",
-"price": 39.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E480740-000/00"
 },
 "E480764-000": {
@@ -2197,12 +2188,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E481137-000/01"
 },
 "E481224-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E481224-000",
 "name": "Flannel Checked Shirt",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E481224-000/01"
 },
 "E481248-000": {
@@ -2251,12 +2242,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E481582-000/00"
 },
 "E481610-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E481610-000",
 "name": "Round Mini Shoulder Bag",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E481610-000/00"
 },
 "E481623-000": {
@@ -2719,12 +2710,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E482661-000/01"
 },
 "E482662-000": {
-"base": 19.9,
+"base": 29.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E482662-000",
 "name": "Relax Wireless Bra",
-"price": 19.9,
+"price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E482662-000/00"
 },
 "E482722-000": {
@@ -3592,12 +3583,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E484787-000/00"
 },
 "E484807-000": {
-"base": 39.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E484807-000",
 "name": "Baggy Barrel Jeans | Tall",
-"price": 39.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E484807-000/00"
 },
 "E484855-000": {
@@ -3610,12 +3601,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E484855-000/00"
 },
 "E484875-000": {
-"base": 59.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E484875-000",
 "name": "Barrel Pants",
-"price": 59.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E484875-000/00"
 },
 "E484996-000": {
@@ -3933,15 +3924,6 @@
 "price": 14.9,
 "url": "https://www.uniqlo.com/us/en/products/E485488-000/00"
 },
-"E485489-000": {
-"base": 14.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E485489-000",
-"name": "MoMA Poster Art Collection UT Graphic T-Shirt",
-"price": 14.9,
-"url": "https://www.uniqlo.com/us/en/products/E485489-000/00"
-},
 "E485564-000": {
 "base": 29.9,
 "currency": "$",
@@ -4051,12 +4033,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E485735-000/00"
 },
 "E485744-000": {
-"base": 39.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E485744-000",
 "name": "Ultra Stretch Active Jogger Pants",
-"price": 39.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E485744-000/00"
 },
 "E485763-000": {
@@ -4303,12 +4285,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E486184-000/00"
 },
 "E486191-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486191-000",
 "name": "HEATTECH Ribbed Beanie",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486191-000/00"
 },
 "E486194-000": {
@@ -4330,48 +4312,48 @@
 "url": "https://www.uniqlo.com/us/en/products/E486199-000/00"
 },
 "E486202-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486202-000",
 "name": "HEATTECH Scarf",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E486202-000/00"
 },
 "E486203-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486203-000",
 "name": "HEATTECH Scarf | Patterned",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E486203-000/00"
 },
 "E486205-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E486205-000",
 "name": "HEATTECH Lined Gloves Padded",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E486205-000/00"
 },
 "E486206-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E486206-000",
 "name": "HEATTECH Lined Gloves | Faux Suede",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E486206-000/00"
 },
 "E486207-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E486207-000",
 "name": "HEATTECH Lined Gloves | Stretch",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E486207-000/00"
 },
 "E486210-000": {
@@ -4510,21 +4492,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E486424-003/00"
 },
 "E486439-000": {
-"base": 9.9,
+"base": 7.9,
 "currency": "$",
 "gender": "BABY",
 "id": "E486439-000",
 "name": "Baby Fleece Leggings | Printed",
-"price": 9.9,
+"price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E486439-000/00"
 },
 "E486439-001": {
-"base": 9.9,
+"base": 7.9,
 "currency": "$",
 "gender": "BABY",
 "id": "E486439-001",
 "name": "Baby Fleece Leggings | Printed",
-"price": 9.9,
+"price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E486439-001/00"
 },
 "E486443-000": {
@@ -4546,30 +4528,30 @@
 "url": "https://www.uniqlo.com/us/en/products/E486444-000/00"
 },
 "E486467-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486467-000",
 "name": "Stretch Easy Ankle Pants",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E486467-000/00"
 },
 "E486468-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486468-000",
 "name": "Stretch Easy Ankle Pants | Denim",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E486468-000/00"
 },
 "E486471-000": {
-"base": 29.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486471-000",
 "name": "Corduroy Easy Ankle Pants",
-"price": 29.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E486471-000/00"
 },
 "E486484-000": {
@@ -4672,48 +4654,48 @@
 "url": "https://www.uniqlo.com/us/en/products/E486591-000/00"
 },
 "E486594-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486594-000",
 "name": "Flannel Shirt | Tartan Check",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486594-000/00"
 },
 "E486595-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486595-000",
 "name": "Flannel Shirt | Tartan Check",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486595-000/00"
 },
 "E486596-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486596-000",
 "name": "Flannel Shirt | Tartan Check",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486596-000/00"
 },
 "E486597-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486597-000",
 "name": "Flannel Shirt | Ombre Check",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486597-000/01"
 },
 "E486598-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486598-000",
 "name": "Flannel Shirt | Tartan Check",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486598-000/00"
 },
 "E486600-000": {
@@ -4726,21 +4708,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E486600-000/00"
 },
 "E486602-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486602-000",
 "name": "Flannel Checked Shirt | Ombre Check",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486602-000/00"
 },
 "E486604-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486604-000",
 "name": "Flannel Shirt | Tartan Check",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486604-000/00"
 },
 "E486614-000": {
@@ -4753,12 +4735,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E486614-000/01"
 },
 "E486615-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E486615-000",
 "name": "Flannel Shirt",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486615-000/00"
 },
 "E486624-000": {
@@ -4780,12 +4762,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E486629-000/00"
 },
 "E486630-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "KIDS",
 "id": "E486630-000",
 "name": "Barrel Leg Jeans | Zip-Fly",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E486630-000/00"
 },
 "E486637-000": {
@@ -5401,12 +5383,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E487153-000/00"
 },
 "E487175-000": {
-"base": 24.9,
+"base": 29.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E487175-000",
 "name": "HEATTECH Extra Warm Cashmere Blend Tights",
-"price": 24.9,
+"price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E487175-000/00"
 },
 "E487185-000": {
@@ -5563,12 +5545,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E487408-000/00"
 },
 "E487412-000": {
-"base": 179.9,
+"base": 149.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E487412-000",
 "name": "Ultra Warm Down Long Coat",
-"price": 179.9,
+"price": 149.9,
 "url": "https://www.uniqlo.com/us/en/products/E487412-000/01"
 },
 "E487420-000": {
@@ -5806,12 +5788,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E487603-000/00"
 },
 "E487608-000": {
-"base": 39.9,
+"base": 49.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E487608-000",
 "name": "Warm Pile Lined Wide Sweatpants",
-"price": 39.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E487608-000/00"
 },
 "E487635-000": {
@@ -5941,12 +5923,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E487908-000/01"
 },
 "E487929-000": {
-"base": 39.9,
+"base": 29.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E487929-000",
 "name": "Fleece Button-Up Pullover",
-"price": 39.9,
+"price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E487929-000/00"
 },
 "E487931-000": {
@@ -6004,12 +5986,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E487959-000/01"
 },
 "E487962-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E487962-000",
 "name": "Boxy Cropped T-Shirt",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E487962-000/00"
 },
 "E487978-000": {
@@ -6130,12 +6112,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E488047-000/00"
 },
 "E488048-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E488048-000",
 "name": "HEATTECH Lined Gloves | Boa Fleece",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E488048-000/00"
 },
 "E488083-000": {
@@ -6643,21 +6625,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E488738-000/00"
 },
 "E488739-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E488739-000",
 "name": "Jersey Easy Work Pants",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E488739-000/00"
 },
 "E488743-000": {
-"base": 49.9,
+"base": 59.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E488743-000",
 "name": "Barrel Jeans",
-"price": 49.9,
+"price": 59.9,
 "url": "https://www.uniqlo.com/us/en/products/E488743-000/00"
 },
 "E488746-000": {
@@ -6751,21 +6733,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E488793-000/00"
 },
 "E488794-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E488794-000",
 "name": "Flannel Shirt",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488794-000/00"
 },
 "E488795-000": {
-"base": 29.9,
+"base": 19.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E488795-000",
 "name": "Flannel Shirt",
-"price": 29.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488795-000/00"
 },
 "E488796-000": {
@@ -6850,21 +6832,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E488850-000/00"
 },
 "E488859-000": {
-"base": 19.9,
+"base": 29.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E488859-000",
 "name": "Utility Shoulder Bag",
-"price": 19.9,
+"price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E488859-000/00"
 },
 "E488866-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E488866-000",
 "name": "Smart Easy Pants | Stripe",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E488866-000/00"
 },
 "E488884-000": {
@@ -7669,39 +7651,39 @@
 "url": "https://www.uniqlo.com/us/en/products/E489508-000/00"
 },
 "E489509-000": {
-"base": 39.9,
+"base": 29.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E489509-000",
 "name": "Cotton Volume Sleeve Shirt | Striped",
-"price": 39.9,
+"price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E489509-000/00"
 },
 "E489565-000": {
-"base": 49.9,
+"base": 59.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E489565-000",
 "name": "Barrel Jeans | Indigo",
-"price": 49.9,
+"price": 59.9,
 "url": "https://www.uniqlo.com/us/en/products/E489565-000/00"
 },
 "E489570-000": {
-"base": 19.9,
+"base": 24.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E489570-000",
 "name": "Round Mini Shoulder Bag",
-"price": 19.9,
+"price": 24.9,
 "url": "https://www.uniqlo.com/us/en/products/E489570-000/00"
 },
 "E489600-000": {
-"base": 39.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E489600-000",
 "name": "Utility Backpack",
-"price": 39.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E489600-000/00"
 },
 "E489608-000": {
@@ -8668,12 +8650,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E490583-000/00"
 },
 "E490585-000": {
-"base": 59.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E490585-000",
 "name": "Wide Cargo Pants",
-"price": 59.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E490585-000/00"
 },
 "E490628-000": {
@@ -8839,21 +8821,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E490926-000/00"
 },
 "E490938-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E490938-000",
 "name": "Stretch Easy Ankle Pants",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E490938-000/00"
 },
 "E490940-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E490940-000",
 "name": "Jersey Easy Work Pants",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E490940-000/00"
 },
 "E490984-000": {
@@ -8965,12 +8947,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E491088-000/00"
 },
 "E491093-000": {
-"base": 39.9,
+"base": 49.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E491093-000",
 "name": "Warm Pile Lined Sweatpants",
-"price": 39.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E491093-000/00"
 },
 "E491096-000": {
@@ -9262,12 +9244,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E491385-000/00"
 },
 "E491388-000": {
-"base": 14.9,
+"base": 19.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E491388-000",
 "name": "AIRism Cotton T-Shirt | Striped",
-"price": 14.9,
+"price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E491388-000/00"
 },
 "E491444-000": {
@@ -9352,12 +9334,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E491511-000/00"
 },
 "E491517-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E491517-000",
 "name": "Smart Easy Pants | Stripe",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E491517-000/00"
 },
 "E491533-000": {
@@ -9406,12 +9388,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E491571-000/01"
 },
 "E491588-000": {
-"base": 39.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E491588-000",
 "name": "Smooth Cotton Sweater",
-"price": 39.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E491588-000/00"
 },
 "E491597-000": {
@@ -9442,12 +9424,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E491608-000/00"
 },
 "E491619-000": {
-"base": 49.9,
+"base": 59.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E491619-000",
 "name": "Cotton Blend Utility Parka",
-"price": 49.9,
+"price": 59.9,
 "url": "https://www.uniqlo.com/us/en/products/E491619-000/00"
 },
 "E491655-000": {
@@ -9991,12 +9973,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E492322-000/00"
 },
 "E492352-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E492352-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Button Down",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E492352-000/00"
 },
 "E492366-000": {
@@ -10864,12 +10846,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E493322-000/00"
 },
 "E493353-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E493353-000",
 "name": "Stretch Easy Ankle Pants | Cordlane",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E493353-000/00"
 },
 "E493359-000": {
@@ -11143,57 +11125,57 @@
 "url": "https://www.uniqlo.com/us/en/products/E493573-000/00"
 },
 "E493575-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E493575-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Striped",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E493575-000/00"
 },
 "E493576-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E493576-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Striped",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E493576-000/00"
 },
 "E493578-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E493578-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Checked",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E493578-000/00"
 },
 "E493579-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E493579-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Checked",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E493579-000/00"
 },
 "E493580-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E493580-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Checked",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E493580-000/00"
 },
 "E493581-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E493581-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Checked",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E493581-000/00"
 },
 "E493591-000": {
@@ -11494,12 +11476,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E494043-000/00"
 },
 "E494071-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E494071-000",
 "name": "Stretch Easy Ankle Pants | Denim",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E494071-000/00"
 },
 "E494382-000": {
@@ -11512,12 +11494,12 @@
 "url": "https://www.uniqlo.com/us/en/products/E494382-000/00"
 },
 "E494398-000": {
-"base": 59.9,
+"base": 49.9,
 "currency": "$",
 "gender": "UNISEX",
 "id": "E494398-000",
 "name": "Barrel Pants",
-"price": 59.9,
+"price": 49.9,
 "url": "https://www.uniqlo.com/us/en/products/E494398-000/00"
 },
 "E494425-000": {
@@ -11620,21 +11602,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E494481-000/00"
 },
 "E494508-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E494508-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Checked",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E494508-000/00"
 },
 "E494509-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E494509-000",
 "name": "SUPIMA® Cotton Easy Care Shirt | Checked",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E494509-000/00"
 },
 "E494541-000": {
@@ -11755,30 +11737,30 @@
 "url": "https://www.uniqlo.com/us/en/products/E494728-000/00"
 },
 "E494835-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E494835-000",
 "name": "Stretch Easy Ankle Pants | Tall",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E494835-000/00"
 },
 "E494836-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E494836-000",
 "name": "Stretch Easy Ankle Pants | Denim | Tall",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E494836-000/00"
 },
 "E494837-000": {
-"base": 49.9,
+"base": 39.9,
 "currency": "$",
 "gender": "MEN",
 "id": "E494837-000",
 "name": "Stretch Easy Ankle Pants | Cordlane | Tall",
-"price": 49.9,
+"price": 39.9,
 "url": "https://www.uniqlo.com/us/en/products/E494837-000/00"
 },
 "E494841-000": {
@@ -11854,21 +11836,21 @@
 "url": "https://www.uniqlo.com/us/en/products/E495975-000/00"
 },
 "E496324-000": {
-"base": 39.9,
+"base": 29.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E496324-000",
 "name": "Cotton Volume Sleeve Shirt",
-"price": 39.9,
+"price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E496324-000/00"
 },
 "E496595-000": {
-"base": 39.9,
+"base": 29.9,
 "currency": "$",
 "gender": "WOMEN",
 "id": "E496595-000",
 "name": "Cotton Volume Sleeve Shirt",
-"price": 39.9,
+"price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E496595-000/00"
 },
 "E496770-000": {
@@ -11881,5 +11863,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798791223
+"saved_at": 1798821675
 }
