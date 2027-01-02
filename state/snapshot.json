@@ -2367,15 +2367,6 @@
 "price": 7.9,
 "url": "https://www.uniqlo.com/us/en/products/E481972-000/00"
 },
-"E481973-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E481973-000",
-"name": "Short Socks | 3 Pairs | Striped",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E481973-000/00"
-},
 "E481977-000": {
 "base": 7.9,
 "currency": "$",
@@ -4635,15 +4626,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E486594-000/00"
 },
-"E486595-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E486595-000",
-"name": "Flannel Shirt | Tartan Check",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E486595-000/00"
-},
 "E486596-000": {
 "base": 19.9,
 "currency": "$",
@@ -4949,15 +4931,6 @@
 "name": "Short Socks | Layered",
 "price": 4.9,
 "url": "https://www.uniqlo.com/us/en/products/E486910-000/00"
-},
-"E486916-000": {
-"base": 4.9,
-"currency": "$",
-"gender": "MEN",
-"id": "E486916-000",
-"name": "Half Socks | Slub Yarn",
-"price": 4.9,
-"url": "https://www.uniqlo.com/us/en/products/E486916-000/00"
 },
 "E486939-000": {
 "base": 7.9,
@@ -6426,15 +6399,6 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E488426-000/00"
 },
-"E488441-000": {
-"base": 19.9,
-"currency": "$",
-"gender": "UNISEX",
-"id": "E488441-000",
-"name": "Wool Cashmere Stole",
-"price": 19.9,
-"url": "https://www.uniqlo.com/us/en/products/E488441-000/00"
-},
 "E488462-000": {
 "base": 19.9,
 "currency": "$",
@@ -7217,15 +7181,6 @@
 "name": "Disney x Formula 1® UT Graphic T-Shirt",
 "price": 29.9,
 "url": "https://www.uniqlo.com/us/en/products/E489256-000/00"
-},
-"E489259-000": {
-"base": 7.9,
-"currency": "$",
-"gender": "KIDS",
-"id": "E489259-000",
-"name": "mofusand UT Graphic T-Shirt",
-"price": 7.9,
-"url": "https://www.uniqlo.com/us/en/products/E489259-000/00"
 },
 "E489284-000": {
 "base": 9.9,
@@ -10566,6 +10521,15 @@
 "price": 19.9,
 "url": "https://www.uniqlo.com/us/en/products/E492990-000/00"
 },
+"E492991-000": {
+"base": 14.9,
+"currency": "$",
+"gender": "KIDS",
+"id": "E492991-000",
+"name": "KAWS UNIVERSE Sweatshirt",
+"price": 14.9,
+"url": "https://www.uniqlo.com/us/en/products/E492991-000/00"
+},
 "E492992-000": {
 "base": 14.9,
 "currency": "$",
@@ -11782,5 +11746,5 @@
 "url": "https://www.uniqlo.com/us/en/products/E496770-000/00"
 }
 },
-"saved_at": 1798860440
+"saved_at": 1798889201
 }
